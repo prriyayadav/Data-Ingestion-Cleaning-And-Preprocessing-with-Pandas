@@ -1,0 +1,57 @@
+# =====================================
+# Customer Data Cleaning & Preprocessing
+# Git Ignore Configuration
+# =====================================
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build and distribution files
+build/
+dist/
+*.egg-info/
+
+# Personal notebook configurations
+.jupyter/
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Ignore temporary generated datasets
+# Keep the original and final project CSV files tracked.
