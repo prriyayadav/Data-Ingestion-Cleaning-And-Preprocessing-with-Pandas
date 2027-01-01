@@ -1,8 +1,19 @@
 # Customer Data Cleaning & Preprocessing
 
-\<p align="center">   \<strong>A Python & Pandas project focused on transforming raw customer data into a clean, consistent and analysis-ready dataset.\</strong> \</p>
+<p align="center">
+  <strong>
+    A Python & Pandas project focused on transforming raw customer data
+    into a clean, consistent and analysis-ready dataset.
+  </strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas)" />   \<img src="[https://img.shields.io/badge/NumPy-Data%20Processing-013243?logo=numpy](https://img.shields.io/badge/NumPy-Data%20Processing-013243?logo=numpy)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" />   \<img src="[https://img.shields.io/badge/Version-1.0-blue](https://img.shields.io/badge/Version-1.0-blue)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas" />
+  <img src="https://img.shields.io/badge/NumPy-Data%20Processing-013243?logo=numpy" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+  <img src="https://img.shields.io/badge/Version-1.0-blue" />
+</p>
 
 ---
 
