@@ -119,19 +119,22 @@ Customer-Data-Cleaning-Preprocessing/
 ├── notebooks/
 │   └── Data_Cleaning_Preprocessing.ipynb
 │
-├── reports/
-│   ├── visualizations/
-│   └── cleaning_summary.md
-│
 ├── docs/
 │   ├── data_dictionary.md
 │   └── data_source.md
 │
+├── reports/
+│   ├── cleaning_summary.md
+│   └── visualizations/
+│       ├── README.md
+│       ├── data_quality_comparison.png
+│       └── memory_usage_comparison.png
+│
 ├── README.md
 ├── requirements.txt
+├── .gitignore
 ├── CHANGELOG.md
-├── LICENSE
-└── .gitignore
+└── LICENSE
 ```
 
 ## Technologies Used
